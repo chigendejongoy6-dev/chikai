@@ -1,0 +1,29 @@
+*{
+    padding: 0%; 
+    margin: 0%;    
+}
+
+.head{
+    text-align: center;
+    margin-top: 20px;
+    margin-bottom: 30px;
+}
+
+h1{
+    color: cadetblue;
+}
+
+
+.button{
+    text-align: center;
+    color: cornflowerblue;
+     
+}
+
+.result{
+    margin-top: 20px;
+    text-decoration: cadetblue;
+}
+
+ 
+    
